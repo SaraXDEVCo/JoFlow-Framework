@@ -1,0 +1,27 @@
+# SaraX Dev Co — JoFlow-Framework ESLint Ignore
+
+# مسارات البناء والحزم والتبعيات
+node_modules/
+dist/
+build/
+coverage/
+out/
+wwwroot/lib/
+**/obj/
+**/bin/
+
+# ملفات التوليد التلقائي والقوالب
+**/*.generated.*
+**/templates/**
+**/boilerplate/**
+
+# اختبارات وأدوات التشغيل المؤقتة
+**/tests/**
+**/test_runner.*
+
+# استثناءات مؤقتة لموديولات مقتبسة/قيد الترحيل (إن وُجدت)
+studio/**
+
+# ملفات البيئة والأسرار المحلية
+.env*
+!.env.example
