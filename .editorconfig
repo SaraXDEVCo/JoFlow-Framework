@@ -1,0 +1,64 @@
+# SaraX Dev Co — JoFlow-Framework EditorConfig
+root = true
+
+# الإعدادات العامة لجميع الملفات
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# ملفات C# وملفات مشاريع .NET 10
+[*.{cs,csproj,props,targets,slnx}]
+indent_style = space
+indent_size = 4
+
+[*.cs]
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_var_elsewhere = true:suggestion
+csharp_prefer_braces = true:warning
+csharp_style_expression_bodied_properties = true:suggestion
+csharp_style_expression_bodied_methods = false:suggestion
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = true
+csharp_using_directive_placement = outside_namespace:warning
+csharp_style_throw_expression = true:warning
+csharp_style_null_propagation = true:suggestion
+csharp_style_coalescing_compound_assignment = true:suggestion
+dotnet_diagnostic.IDE0005.severity = warning
+dotnet_diagnostic.CA1062.severity = warning
+dotnet_diagnostic.CA1822.severity = suggestion
+
+# TypeScript / JavaScript / الواجهات
+[*.{ts,tsx,js,jsx,mjs,cjs,vue,css,scss,html}]
+indent_style = space
+indent_size = 2
+max_line_length = 100
+
+# Python (إن وُجدت سكربتات مساعدة)
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 100
+
+# JSON / YAML / XML
+[*.json]
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+[*.xml]
+indent_style = space
+indent_size = 2
+
+# Markdown وملفات التوثيق
+[*.md]
+trim_trailing_whitespace = false
