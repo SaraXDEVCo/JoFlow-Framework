@@ -1,0 +1,41 @@
+{
+  "branches": [
+    "main",
+    {
+      "name": "develop",
+      "prerelease": "alpha"
+    }
+  ],
+  "plugins": [
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "angular",
+        "releaseRules": [
+          {
+            "breaking": true,
+            "release": false
+          }
+        ]
+      }
+    ],
+    "@semantic-release/release-notes-generator",
+    [
+      "@semantic-release/exec",
+      {
+        "prepareCmd": "node -e \"const fs = require('fs'); const p = 'Directory.Build.props'; let xml = fs.readFileSync(p, 'utf8'); const v = '${nextRelease.version}'; xml = xml.includes('<Version>') ? xml.replace(/<Version>.*?<\\/Version>/, '<Version>' + v + '</Version>') : xml.replace('</PropertyGroup>', '  <Version>' + v + '</Version>\\n  </PropertyGroup>'); fs.writeFileSync(p, xml);\""
+      }
+    ],
+    [
+      "@semantic-release/git",
+      {
+        "assets": [
+          "Directory.Build.props",
+          "CHANGELOG.md"
+        ],
+        "message": "chore(release): bump version to ${nextRelease.version}\n\n${nextRelease.notes}"
+      }
+    ],
+    "@semantic-release/github"
+  ]
+}
