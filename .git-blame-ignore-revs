@@ -1,0 +1,10 @@
+# SaraX Dev Co — JoFlow-Framework Git Blame Ignore Revisions
+# Since Git 2.23, git blame can skip bulk formatting, header updates, or
+# automated lint/refactor commits so authorship points to real logic changes.
+#
+# Enable once per local clone:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+#
+# Add full 40-character commit SHAs below only for commits in SaraXDEVCo/JoFlow-Framework
+# (e.g., dotnet format, CSharpier, Prettier/ESLint bulk passes, license header sweeps).
+# Do not copy commit hashes from external repositories such as Frappe.
