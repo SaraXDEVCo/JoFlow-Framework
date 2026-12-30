@@ -1,0 +1,6 @@
+# SaraX Dev Co — JoFlow-Framework Crowdin Configuration
+preserve_hierarchy: true
+
+files:
+  - source: /src/04.Presentation/locales/messages.pot
+    translation: /src/04.Presentation/locales/%two_letters_code%.po
