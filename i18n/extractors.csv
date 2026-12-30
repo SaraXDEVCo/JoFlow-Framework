@@ -1,0 +1,7 @@
+# SaraX Dev Co — JoFlow-Framework Localization Extractors
+src/**/*.cs,joflow.i18n.extractors.csharp.extract
+src/**/*.resx,joflow.i18n.extractors.resx.extract
+src/**/*.ts,joflow.i18n.extractors.typescript.extract
+src/**/*.tsx,joflow.i18n.extractors.typescript.extract
+src/**/*.html,joflow.i18n.extractors.html.extract
+src/**/metadata/**/*.json,joflow.i18n.extractors.metadata.extract
