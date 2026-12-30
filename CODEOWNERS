@@ -1,24 +1,21 @@
 # SaraX Dev Co — JoFlow-Framework CODEOWNERS
-# Each line is a file pattern followed by one or more GitHub users or teams
-# (e.g., @SaraXDEVCo/core-maintainers). Replace placeholders before enabling
-# required code-owner reviews in branch protection.
 
-# Default owners for the entire repository
-*                       @SaraXDEVCo/maintainers
+# Default owner for the entire repository
+*                        @SaraXDEVCo
 
 # Core, modules, infrastructure, and host projects (.NET 10 / C#)
-src/01.Core/            @SaraXDEVCo/architecture-team
-src/02.Modules/         @SaraXDEVCo/architecture-team
-src/03.Infrastructure/  @SaraXDEVCo/platform-team
-src/Hosts/              @SaraXDEVCo/platform-team
-Directory.Build.props   @SaraXDEVCo/platform-team
-Directory.Packages.props @SaraXDEVCo/platform-team
-JoFlow.slnx             @SaraXDEVCo/platform-team
+src/01.Core/             @SaraXDEVCo
+src/02.Modules/          @SaraXDEVCo
+src/03.Infrastructure/   @SaraXDEVCo
+src/Hosts/               @SaraXDEVCo
+Directory.Build.props    @SaraXDEVCo
+Directory.Packages.props @SaraXDEVCo
+JoFlow.slnx              @SaraXDEVCo
 
 # Presentation layer & TypeScript UI (RTL/LTR)
-src/04.Presentation/    @SaraXDEVCo/frontend-team
+src/04.Presentation/     @SaraXDEVCo
 
 # Tests & CI/governance
-tests/                  @SaraXDEVCo/qa-team
-.github/                @SaraXDEVCo/devops-team
-SECURITY.md             @SaraXDEVCo/security-team
+tests/                   @SaraXDEVCo
+.github/                 @SaraXDEVCo
+SECURITY.md              @SaraXDEVCo
