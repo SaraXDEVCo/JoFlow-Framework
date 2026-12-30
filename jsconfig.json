@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"checkJs": false
+	},
+	"include": [
+		"src/04.Presentation/**/*.js",
+		"src/04.Presentation/**/*.ts",
+		"src/Hosts/**/*.js"
+	],
+	"exclude": [
+		"node_modules",
+		"**/dist/**",
+		"**/wwwroot/lib/**"
+	]
+}
