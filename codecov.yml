@@ -1,0 +1,43 @@
+codecov:
+  require_ci_to_pass: yes
+
+coverage:
+  range: 60..90
+  status:
+    project:
+      default:
+        target: auto
+        threshold: 0.5%
+        flags:
+          - server
+    patch:
+      default:
+        target: 85%
+        threshold: 0%
+        only_pulls: true
+        if_ci_failed: ignore
+        flags:
+          - server
+
+comment:
+  layout: "condensed_header, condensed_files"
+  hide_project_coverage: true
+  require_changes: "coverage_drop OR uncovered_patch"
+
+flags:
+  server:
+    paths:
+      - "**/*.cs"
+    carryforward: true
+  ui:
+    paths:
+      - "**/*.ts"
+      - "**/*.tsx"
+    carryforward: true
+
+profiling:
+  critical_files_paths:
+    - src/01.Core/**
+    - src/02.Modules/**
+    - src/03.Infrastructure/**
+    - src/Hosts/**
