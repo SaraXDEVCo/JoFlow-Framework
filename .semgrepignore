@@ -1,0 +1,20 @@
+# SaraX Dev Co — JoFlow-Framework Semgrep Ignore
+
+# Build & package artifacts
+**/bin/
+**/obj/
+TestResults/
+coverage/
+node_modules/
+dist/
+build/
+wwwroot/lib/
+
+# Generated & vendored files
+**/*.generated.*
+**/*.Designer.cs
+**/Migrations/
+
+# E2E / test harnesses (review if scanning test fixtures is desired)
+playwright/
+tests/
