@@ -1,0 +1,25 @@
+# SaraX Dev Co — JoFlow-Framework Mergify Rules
+
+pull_request_rules:
+  - name: Block direct PRs to release/maintenance branches
+    conditions:
+      - and:
+          - author!=github-actions[bot]
+          - author!=dependabot[bot]
+          - author!=mergify[bot]
+          - base~=^release/
+    actions:
+      close:
+        comment: |
+          @{{ author }}, thanks for the contribution. Direct pull requests to release branches are not accepted.
+          Please target `develop` (or `main` per repository release rules) and review `CONTRIBUTING.md`.
+
+  - name: Backport to develop when labeled
+    conditions:
+      - label=backport-develop
+    actions:
+      backport:
+        branches:
+          - develop
+        assignees:
+          - "{{ author }}"
