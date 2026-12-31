@@ -1,0 +1,9 @@
+# SaraX Dev Co — JoFlow-Framework Issue Template Configuration
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions & Q&A
+    url: https://github.com/SaraXDEVCo/JoFlow-Framework/discussions
+    about: For general Q&A, architecture discussions, and community help
+  - name: Security Advisories
+    url: https://github.com/SaraXDEVCo/JoFlow-Framework/security/advisories
+    about: Report vulnerabilities privately instead of opening a public issue
