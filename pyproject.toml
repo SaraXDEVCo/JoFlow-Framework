@@ -1,0 +1,37 @@
+# SaraX Dev Co — JoFlow-Framework Optional Python Tooling (Legacy/Sidecar Only)
+# Core framework runtime is .NET 10 (C# + EF Core) and TypeScript; keep this file
+# only if your repository still runs optional Python sidecars or migration helpers.
+
+[project]
+name = "joflow-tooling"
+version = "0.1.0"
+authors = [
+    { name = "SaraX Dev Co", email = "dev@sarax.example" }
+]
+description = "Optional Python automation and sidecar utilities for JoFlow-Framework"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/SaraXDEVCo/JoFlow-Framework"
+Repository = "https://github.com/SaraXDEVCo/JoFlow-Framework.git"
+"Bug Reports" = "https://github.com/SaraXDEVCo/JoFlow-Framework/issues"
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
