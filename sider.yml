@@ -1,0 +1,7 @@
+# SaraX Dev Co — JoFlow-Framework Static Analysis Configuration
+# Core stack uses .NET 10 (C#) and TypeScript; configure CI/EditorConfig/ESLint
+# rules here if your Sider runner supports custom/dotnet/eslint checks.
+linter:
+  editorconfig:
+    target:
+      - .editorconfig
