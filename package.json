@@ -1,0 +1,49 @@
+{
+  "name": "joflow-framework",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend build tooling and UI utilities for JoFlow Framework (.NET 10 + TypeScript)",
+  "scripts": {
+    "build": "node esbuild",
+    "production": "node esbuild --production",
+    "watch": "node esbuild --watch",
+    "update-icons": "node esbuild/update_icons.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaraXDEVCo/JoFlow-Framework.git"
+  },
+  "author": "SaraX Dev Co",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/SaraXDEVCo/JoFlow-Framework/issues"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "homepage": "https://github.com/SaraXDEVCo/JoFlow-Framework#readme",
+  "dependencies": {
+    "@redis/client": "^1.5.8",
+    "chalk": "^2.3.2",
+    "cliui": "^7.0.4",
+    "cookie": "^0.7.0",
+    "dompurify": "^3.4.0",
+    "esbuild": "^0.28.1",
+    "fast-deep-equal": "^2.0.1",
+    "fast-glob": "^3.2.5",
+    "rtlcss": "^4.3.0",
+    "sass": "^1.63.0",
+    "sass-embedded": "^1.100.0",
+    "yargs": "^17.5.1"
+  },
+  "optionalDependencies": {
+    "bufferutil": "^4.0.8",
+    "utf-8-validate": "^6.0.3"
+  },
+  "devDependencies": {
+    "lucide-static": "1.47.0",
+    "source-map-js": "^1.2.1",
+    "typescript": "^5.7.0"
+  }
+}
